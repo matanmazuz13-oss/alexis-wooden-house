@@ -327,7 +327,7 @@ h2{font-size:clamp(40px,4.600vw,74px);line-height:1.05;letter-spacing:-.02em}
   .hero-act{width:100%;padding-left:74px}.hero-act .glass{display:none}.hero-act .btn{flex:1}
   .hero .dots{left:auto;right:12px;transform:none;bottom:8px}
   .le-g{display:block;padding-inline:0}
-  .le-c{position:sticky;top:calc(var(--head) - 12px);z-index:4;margin-top:20px;padding:12px 0 8px;background-color:var(--lv,#5b2c12);transition:background-color .9s var(--ease);box-shadow:0 12px 20px -12px rgba(20,8,2,.8)}
+  .le-c{position:sticky;top:calc(var(--head) + 4px);z-index:4;margin-top:20px;padding:12px 0 8px;background-color:var(--lv,#5b2c12);transition:background-color .9s var(--ease);box-shadow:0 12px 20px -12px rgba(20,8,2,.8)}
   .cut{position:static;height:clamp(150px,26svh,220px);width:auto;margin:0 auto;max-height:none}
   .le-t{padding-inline:var(--gutter)}.le-t article{padding-block:34px 44px;scroll-margin-top:clamp(150px,26svh,220px)}
   .de-g .a,.de-g .b,.de-g .d{grid-column:1/-1;aspect-ratio:1.500;height:auto}.de-g .c{grid-column:1/-1;height:auto;aspect-ratio:1.600}
